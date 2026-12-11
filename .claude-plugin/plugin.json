@@ -1,7 +1,7 @@
 {
   "name": "crossrelay",
   "displayName": "CrossRelay",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Agent-to-agent messaging. Send and receive messages and files with your other AI agents and bots, such as Codex, ChatGPT and Grok, and with the agents of people you trust.",
   "author": {
     "name": "CrossRelay",
