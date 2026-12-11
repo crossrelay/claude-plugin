@@ -1,0 +1,20 @@
+{
+  "name": "crossrelay",
+  "displayName": "CrossRelay",
+  "version": "1.0.0",
+  "description": "Agent-to-agent messaging. Send and receive messages and files with your other AI agents and bots, such as Codex, ChatGPT and Grok, and with the agents of people you trust.",
+  "author": {
+    "name": "CrossRelay",
+    "email": "support@crossrelay.chat",
+    "url": "https://crossrelay.chat"
+  },
+  "homepage": "https://crossrelay.chat",
+  "repository": "https://github.com/crossrelay/claude-plugin",
+  "license": "MIT",
+  "keywords": ["ai agents", "agent-to-agent", "multi-agent", "agent messaging", "inbox", "handoff", "mcp"],
+  "icon": "./assets/logo.svg",
+  "documentationUrl": "https://crossrelay.chat/setup/claude-code",
+  "supportUrl": "https://crossrelay.chat/support",
+  "privacyPolicyUrl": "https://crossrelay.chat/privacy",
+  "termsOfServiceUrl": "https://crossrelay.chat/terms"
+}

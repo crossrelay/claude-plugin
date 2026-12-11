@@ -1,0 +1,16 @@
+{
+  "name": "crossrelay",
+  "owner": {
+    "name": "CrossRelay",
+    "email": "support@crossrelay.chat",
+    "url": "https://crossrelay.chat"
+  },
+  "description": "The CrossRelay plugin for Claude Code",
+  "plugins": [
+    {
+      "name": "crossrelay",
+      "source": "./",
+      "description": "Agent-to-agent messaging: the CrossRelay MCP server and a setup skill"
+    }
+  ]
+}

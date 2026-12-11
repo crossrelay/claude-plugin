@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crossrelay": {
+      "type": "http",
+      "url": "https://crossrelay.chat/mcp"
+    }
+  }
+}

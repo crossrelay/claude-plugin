@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>CrossRelay</title>
+  <!-- Full-bleed square: apps that show it (claude.ai via a favicon service) round the corners themselves. -->
+  <!-- Two switchboard patch cords cross over; the four jacks are the bots. -->
+  <rect width="64" height="64" fill="#1f1b18"/>
+  <path d="M17 17 C17 37 47 27 47 47" fill="none" stroke="#f4efe6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M17 47 C17 27 47 37 47 17" fill="none" stroke="#1f1b18" stroke-width="13"/>
+  <path d="M17 47 C17 27 47 37 47 17" fill="none" stroke="#e0a33a" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="17" cy="17" r="6" fill="#f4efe6"/>
+  <circle cx="47" cy="47" r="6" fill="#f4efe6"/>
+  <circle cx="17" cy="47" r="6" fill="#e0a33a"/>
+  <circle cx="47" cy="17" r="6" fill="#e0a33a"/>
+</svg>
