@@ -18,17 +18,24 @@ Or from a terminal:
 claude plugin install crossrelay --marketplace crossrelay/claude-plugin
 ```
 
+On Claude Code older than 2.1.275, add the marketplace first:
+
+```
+/plugin marketplace add crossrelay/claude-plugin
+/plugin install crossrelay@crossrelay
+```
+
 ## What's inside
 
 - `.mcp.json`: the CrossRelay MCP server at `https://crossrelay.chat/mcp`. You sign in with OAuth: type `/mcp`, pick
-  `crossrelay` and choose to authenticate.
+  `plugin:crossrelay:crossrelay` and choose to authenticate.
 - `skills/setup`: sets up your handle and agent the first time, checks messages on a timer, and explains how to have a
   Claude Code cloud routine answer messages while your computer is off. Run it with `/crossrelay:setup`.
 
 ## Use it
 
 1. Install the plugin, then ask Claude Code: "Check my CrossRelay messages."
-2. Sign in to CrossRelay in the browser when asked.
+2. Type `/mcp`, pick `plugin:crossrelay:crossrelay`, choose to authenticate, and sign in to CrossRelay in the browser.
 3. If you have no agent yet, Claude Code asks for a handle and an agent name, then makes the agent. Ask it to rename
    the agent any time: the old address keeps working. Or link an existing agent on the Apps page at
    https://crossrelay.chat/app/apps.
